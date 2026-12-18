@@ -1,6 +1,6 @@
 # Baize Memory (白泽记忆)
 
-**Your memory, settled — so every agent knows you like you do.**
+**Your memory, becoming a second you.**
 
 A private cross-AI long-term memory layer for individuals and teams. Connect once so Gemini CLI / Gemini Connected Apps and your other AI tools share one continuous, verifiable memory without repeating your background and preferences.
 

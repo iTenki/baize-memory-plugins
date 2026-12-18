@@ -1,9 +1,9 @@
 {
   "name": "baize-memory",
   "displayName": "Baize Memory",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "icon": "icon.png",
-  "description": "Your memory, settled — so every agent knows you like you do. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
+  "description": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
   "locales": {
     "zh-CN": {
       "name": "白泽记忆 Baize Memory",
@@ -15,15 +15,15 @@
     },
     "en": {
       "name": "Baize Memory",
-      "description": "Your memory, settled — so every agent knows you like you do. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills)."
+      "description": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills)."
     },
     "ja": {
       "name": "Baize Memory（白沢記憶）",
-      "description": "思考は記憶へ。どのAIとも、息が合う。個人とチームのためのクロス AI 長期記憶レイヤー。一度の接続で無制限の記憶定着に対応し、記憶ポートレート・瞬時記憶・記憶グラフ（ナレッジベース・知識グラフ・Skills）を生成します。"
+      "description": "あなたの記憶が、もうひとりのあなたになる。個人とチームのためのクロス AI 長期記憶レイヤー。一度の接続で無制限の記憶定着に対応し、記憶ポートレート・瞬時記憶・記憶グラフ（ナレッジベース・知識グラフ・Skills）を生成します。"
     },
     "ko": {
       "name": "Baize Memory (백택 기억)",
-      "description": "생각은 기억으로, 모든 AI와 완벽한 호흡. 개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번의 연결로 무제한 기억 정착을 지원하며 기억 프로필, 순시 기억, 기억 그래프(지식 베이스, 지식 그래프, Skills)를 생성합니다."
+      "description": "당신의 기억이, 또 다른 당신이 됩니다. 개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번의 연결로 무제한 기억 정착을 지원하며 기억 프로필, 순시 기억, 기억 그래프(지식 베이스, 지식 그래프, Skills)를 생성합니다."
     }
   },
   "homepage": "https://baizememory.com",

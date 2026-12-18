@@ -1,6 +1,6 @@
 # Baize Memory（白泽记忆）— Gemini
 
-**Your memory, settled — so every agent knows you like you do.**  
+**Your memory, becoming a second you.**  
 **所思皆沉淀，所言皆默契。**
 
 Cross-AI long-term memory powered by **Baize Memory MCP** (`https://baizememory.com/mcp`). Connect once to retain your profile, preferences, daily memory, knowledge base, and active Skills across AI tools.

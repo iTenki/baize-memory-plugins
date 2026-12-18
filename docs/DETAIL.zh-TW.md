@@ -4,11 +4,11 @@
 
 面向個人與團隊的跨 AI 長期記憶層。一次接入後，Gemini CLI / Gemini Connected Apps 與您常用的其他 AI 工具共享同一套私有記憶體系，告別跨平台重複交代背景與偏好。
 
-## 關於白澤（About Us）
+## About Us
 
 在東方上古神話中，白澤是通曉萬物、能言人語、明辨真偽的祥瑞神獸。相傳白澤巡遊東海時遇見黃帝，將鬼神精怪的名號與趨避之法告知黃帝，後人據此繪成《白澤圖》，寓意洞察條理、去偽存真、留存長久之智。
 
-我們將產品命名為「白澤（Baize Memory）」，正是希望在多 AI 並行的時代，為您守護一份清晰、連續且可核查的個人記憶。無論您在 Claude、ChatGPT、Cursor、Codex、WorkBuddy 還是 Gemini CLI / Gemini Connected Apps 等工具裡對話或工作，白澤記憶都會把零散的上下文沉澱下來，去偽存真，讓每一個 AI 第一次開口就懂您。
+產品命名為「白澤（Baize Memory）」，正是希望在多 AI 並行的時代，為您守護一份清晰、連續且可核查的個人記憶。無論您在 Claude、ChatGPT、Cursor、Codex、WorkBuddy 還是 Gemini CLI / Gemini Connected Apps 等工具裡對話或工作，白澤記憶都會把零散的上下文沉澱下來，去偽存真，讓每一個 AI 第一次開口就懂您。
 
 ### 通曉條理，去偽存真
 
