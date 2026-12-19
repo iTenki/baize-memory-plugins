@@ -8,7 +8,7 @@
 
 在东方上古神话中，白泽是通晓万物、能言人语、明辨真伪的祥瑞神兽。相传白泽巡游东海时遇见黄帝，将鬼神精怪的名号与趋避之法告知黄帝，后人据此绘成《白泽图》，寓意洞察条理、去伪存真、留存长久之智。
 
-产品命名为「白泽（Baize Memory）」，正是希望在多 AI 并行的时代，为您守护一份清晰、连续且可核查的个人记忆。无论您在 Claude、ChatGPT、Cursor、Codex、WorkBuddy 还是 Gemini CLI / Gemini Connected Apps 等工具里对话或工作，白泽记忆都会把零散的上下文沉淀下来，去伪存真，让每一个 AI 第一次开口就懂您。
+产品命名为「白泽（Baize Memory）」，正是希望在多 AI 并行的时代，为您守护一份清晰、连续且可核查的个人记忆。无论您在 Claude、ChatGPT、Codex、Muse、DeepSeek Harness，还是 WorkBuddy、豆包、Qoder 等工具里对话或工作，白泽记忆都会把零散的上下文沉淀下来，去伪存真，让每一个 AI 第一次开口就懂您。
 
 ### 通晓条理，去伪存真
 

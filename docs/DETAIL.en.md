@@ -8,7 +8,7 @@ A private cross-AI long-term memory layer for individuals and teams. Connect onc
 
 In ancient Eastern mythology, Baize is a wise, auspicious beast said to understand all things, speak human language, and discern truth from falsehood. Legends tell of Baize sharing this knowledge with the Yellow Emperor, recorded in the *Book of Baize* — a symbol of clarity, discernment, and lasting wisdom.
 
-We named Baize Memory after this guardian so that in an era of many AIs working side by side, you can keep one clear, continuous, and verifiable personal memory across Claude, ChatGPT, Cursor, Codex, WorkBuddy, Gemini CLI / Gemini Connected Apps, and more.
+We named Baize Memory after this guardian so that in an era of many AIs working side by side, you can keep one clear, continuous, and verifiable personal memory across Claude, ChatGPT, Codex, Muse, DeepSeek Harness, etc.
 
 ### Clarity & Truth Over Silent Overwrites
 

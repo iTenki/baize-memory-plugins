@@ -8,7 +8,7 @@
 
 東洋の古代神話に登場する「白澤（ハクタク）」は、万物の理に通じ、人語を解し、真偽を見極める瑞獣です。黄帝に天下の知識を授け『白澤図』として残した伝説は、混沌から秩序を見出す知恵の象徴とされています。
 
-複数の AI が並行する時代に、明確で連続し、検証可能な個人の記憶を守るため「白澤（Baize Memory）」と名付けました。Claude、ChatGPT、Cursor、Codex、WorkBuddy、Gemini CLI / Gemini Connected Apps などで会話しても、どの AI も最初の一言からあなたを理解します。
+複数の AI が並行する時代に、明確で連続し、検証可能な個人の記憶を守るため「白澤（Baize Memory）」と名付けました。Claude、ChatGPT、Codex、Muse、DeepSeek Harness などで会話しても、どの AI も最初の一言からあなたを理解します。
 
 ### 道理を見極め、真偽を分ける
 
