@@ -68,5 +68,6 @@
       "label": "Settling Schedule",
       "url": "https://baizememory.com/#/settings"
     }
-  ]
+  ],
+  "hooks": "hooks/hooks.json"
 }
