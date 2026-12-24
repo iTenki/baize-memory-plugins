@@ -50,10 +50,14 @@ const DIRTY_DUMP_PATTERNS = [
   /^\s*at\s+\S+\s+\([^)]+:\d+:\d+\)/m,
   /\bexit_code["']?\s*[:=]\s*\d+/i,
   /^\s*[\[{][\s\S]{250,}[\]}]\s*$/,
+  /^(?:Enumerating objects:|Counting objects:|Compressing objects:|Delta compression using|Writing objects:|remote: Resolving deltas:)/m,
+  /^Merge (?:made by the|branch )'/m,
+  /^\s*[0-9a-f]{7,40}\.\.[0-9a-f]{7,40}\s+\S+\s*->\s*\S+/m,
+  /^To https?:\/\/\S+\.git\s*$/m,
 ];
 
 const DURABLE_SIGNAL_RE =
-  /(?:记住|帮我记|以后|今后|永远|千万别|不要再|必须|默认|统一用|改成|换成|偏好|习惯|规则|规范|原则|约定|决定|确定|计划|截止|部署在|运行在|域名是|账号是|邮箱是|我们项目|我的项目|我喜欢|我不喜欢|我只用|我不用|\bremember\b|\balways\b|\bnever\b|\bprefer\b|\brule\b|\bconvention\b|\bdecision\b|\bdecided\b|\bdeadline\b|\bdeployed on\b|\bfrom now on\b)/i;
+  /(?:记住|帮我记|以后|今后|永远|千万别|不要再|必须|默认|统一用|改成|换成|偏好|习惯|规则|规范|原则|约定|决定|确定|计划|截止|部署在|运行在|域名是|账号是|邮箱是|我们项目|我的项目|我喜欢|我不喜欢|我只用|我不用|发布|上线|新增|优化|修复|版本|v\d+\.\d+\.\d+|\bremember\b|\balways\b|\bnever\b|\bprefer\b|\brule\b|\bconvention\b|\bdecision\b|\bdecided\b|\bdeadline\b|\bdeployed on\b|\bfrom now on\b|\bchangelog\b|\breleased?\b|\bfixed\b|\badded\b)/i;
 
 function resolveApiKey() {
   const envKey = (process.env.BAIZE_API_KEY || "").trim();
