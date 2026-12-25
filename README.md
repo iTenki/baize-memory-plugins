@@ -49,18 +49,18 @@ Then:
 
 ## Available Tools
 
-| Tool | Purpose | Quota |
+| Tool | Purpose | Monthly limit |
 | :--- | :--- | :--- |
-| `memory_recall` | Recall long-term profile, preferences, and recent facts | Counts toward monthly Recall cap |
-| `daily_memory_get` | Retrieve daily memory and open-loop items | Counts toward monthly Recall cap |
-| `knowledge_search` | Search personal knowledge base entities and relations | Counts toward monthly Recall cap |
-| `profile_get` | Read structured long-term memory profile | Counts toward monthly Recall cap |
-| `memory_write` | Record new enduring facts, preferences, decisions, or corrections | **Not blocked by monthly Recall cap** |
-| `memory_forget` | Remove outdated or incorrect entries | Does not count toward Recall cap |
-| `memory_conflict_resolve` | Resolve pending memory conflicts | Does not count toward Recall cap |
-| `memory_strengthen_answer` | Answer memory strengthening questions | Does not count toward Recall cap |
-| `settling_status` | View plan, next settling time, and memory/MCP counts | Does not count toward Recall cap |
-| `baize_guide` | Get onboarding and usage guidance | Does not count toward Recall cap |
+| `memory_recall` | Recall long-term profile, preferences, and recent facts | Unlimited (anti-abuse rate limits only) |
+| `daily_memory_get` | Retrieve daily memory and open-loop items | Unlimited (anti-abuse rate limits only) |
+| `knowledge_search` | Search personal knowledge base entities and relations | Unlimited (anti-abuse rate limits only) |
+| `profile_get` | Read structured long-term memory profile | Unlimited (anti-abuse rate limits only) |
+| `memory_write` | Record new enduring facts, preferences, decisions, or corrections | **Unlimited** |
+| `memory_forget` | Remove outdated or incorrect entries | Unlimited |
+| `memory_conflict_resolve` | Resolve pending memory conflicts | Unlimited |
+| `memory_strengthen_answer` | Answer memory strengthening questions | Unlimited |
+| `settling_status` | View plan, next settling time, and memory/MCP counts | Unlimited |
+| `baize_guide` | Get onboarding and usage guidance | Unlimited |
 
 ## Everyday Examples
 
@@ -71,9 +71,9 @@ No commands to memorize — just talk naturally:
 - "Remember that I prefer concise, direct answers."
 - "What are my pending memory conflicts or strengthening questions?"
 
-## Quota & Stability Guidelines
+## Recall Limits & Stability Guidelines
 
-- **Monthly quota policy**: Plan limits apply **only to MCP Recall calls**. Writing new memories (`memory_write`) is never blocked by the monthly recall cap.
+- **Recall policy**: MCP Recalls are **unlimited on all plans** (no monthly cap); writing new memories (`memory_write`) is likewise never blocked by a monthly quota.
 - **Anti-abuse rate limits**: Default limits are **60 req/min per key** and **180 req/min per account**. Repeated `429` responses trigger a temporary cooldown; 10 failed auth attempts in 15 minutes lock the IP.
 - **Best practices**: Call `memory_recall` once per new conversation; batch related enduring facts into one `memory_write`; stop retrying immediately on HTTP `429` or `401`.
 
@@ -85,7 +85,7 @@ No commands to memorize — just talk naturally:
 - Memory Strengthening: https://baizememory.com/#/strengthen
 - Memory Conflicts: https://baizememory.com/#/conflicts
 - Knowledge Graph & Skills: https://baizememory.com/#/knowledge
-- Plans & Quota: https://baizememory.com/#/plans
+- Plans & Usage: https://baizememory.com/#/plans
 - Settling Schedule: https://baizememory.com/#/settings
 
 ## Why I Built Baize Memory
