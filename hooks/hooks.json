@@ -6,7 +6,7 @@
           {
             "type": "command",
             "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=start",
-            "timeout": 5
+            "timeout": 10000
           }
         ]
       }
@@ -17,7 +17,7 @@
           {
             "type": "command",
             "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=prompt",
-            "timeout": 5
+            "timeout": 10000
           }
         ]
       }
@@ -28,7 +28,7 @@
           {
             "type": "command",
             "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=capture",
-            "timeout": 5
+            "timeout": 10000
           }
         ]
       }
