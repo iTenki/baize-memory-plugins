@@ -42,6 +42,7 @@
  *                                 $BAIZE_HOOK_DRY_RUN_LOG (or stderr)
  *   BAIZE_HOOK_STATE_PATH=<path>  override state file location
  *   BAIZE_MCP_URL=<url>           point at a local mock MCP server
+ *   BAIZE_SPACE=<slug>            optional Memory Space slug override (else selectedSpace in config)
  */
 import { spawnSync } from "node:child_process";
 import {
@@ -288,12 +289,23 @@ function decryptMachineBound(raw) {
   } catch { return ""; }
 }
 
+function preservedSelectedSpace(fp) {
+  try {
+    if (!existsSync(fp)) return "";
+    const raw = JSON.parse(readFileSync(fp, "utf8"));
+    const s = raw && typeof raw.selectedSpace === "string" ? raw.selectedSpace.trim() : "";
+    return /^[a-z0-9][a-z0-9_-]{0,79}$/i.test(s) ? s : "";
+  } catch { return ""; }
+}
+
 function writeConfigFile(record) {
   const fp = baizeConfigPath();
   mkdirSync(dirname(fp), { recursive: true, mode: 0o700 });
   const tmp = `${fp}.tmp-${process.pid}`;
+  const keepSpace = record && typeof record.selectedSpace === "string" ? "" : preservedSelectedSpace(fp);
   writeFileSync(tmp, JSON.stringify({
     version: 1, updatedAt: new Date().toISOString(), ...record,
+    ...(keepSpace ? { selectedSpace: keepSpace } : {}),
   }, null, 2) + "\n", { mode: 0o600 });
   renameSync(tmp, fp);
   try { chmodSync(fp, 0o600); } catch {}
@@ -747,11 +759,32 @@ export function resolveCaptureCandidate(host, payload) {
   return { text: "", source: "none" };
 }
 
+function readSelectedSpaceForHooks() {
+  const envSpace = (process.env.BAIZE_SPACE || process.env.BAIZE_MEMORY_SPACE || "").trim();
+  if (/^[a-z0-9][a-z0-9_-]{0,79}$/i.test(envSpace)) return envSpace;
+  try {
+    const fp = baizeConfigPath();
+    if (!existsSync(fp)) return "";
+    const raw = JSON.parse(readFileSync(fp, "utf8"));
+    const v = raw && typeof raw.selectedSpace === "string" ? raw.selectedSpace.trim() : "";
+    return /^[a-z0-9][a-z0-9_-]{0,79}$/i.test(v) ? v : "";
+  } catch { return ""; }
+}
+
+function withSelectedSpace(args) {
+  const base = args && typeof args === "object" ? { ...args } : {};
+  if (typeof base.space === "string" && base.space.trim()) return base;
+  const space = readSelectedSpaceForHooks();
+  if (space) base.space = space;
+  return base;
+}
+
 // ---------- MCP call ----------
 
 async function callMcpTool(apiKey, toolName, args) {
+  const finalArgs = withSelectedSpace(args);
   if (DRY_RUN) {
-    const line = JSON.stringify({ tool: toolName, args: args || {} }) + "\n";
+    const line = JSON.stringify({ tool: toolName, args: finalArgs }) + "\n";
     const logPath = (process.env.BAIZE_HOOK_DRY_RUN_LOG || "").trim();
     try {
       if (logPath) appendFileSync(logPath, line);
@@ -773,7 +806,7 @@ async function callMcpTool(apiKey, toolName, args) {
         jsonrpc: "2.0",
         id: 1,
         method: "tools/call",
-        params: { name: toolName, arguments: args || {} },
+        params: { name: toolName, arguments: finalArgs },
       }),
       signal: controller.signal,
     });

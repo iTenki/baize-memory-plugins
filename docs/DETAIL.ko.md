@@ -44,7 +44,7 @@ Baize Memory는 처음부터 제품으로 기획한 것이 아니라, 제가 여
 
 1. Gemini CLI / Gemini Connected Apps에서 **Plugins → 플러그인 추가**를 열고 **npm 공식 저장소**(`registry.npmjs.org`)에서 **`gemini-baize-memory`**를 설치합니다(또는 `gemini extensions install --path=.`).
 2. [baizememory.com](https://baizememory.com)에 로그인해 연결 페이지에서 `BAIZE_API_KEY`를 생성합니다.
-3. **Plugins → gemini-baize-memory**에서 키를 붙여넣고 **저장 및 테스트**를 누릅니다. MCP 도구용으로 DSH 자격 증명 또는 환경 변수 `BAIZE_API_KEY`에도 설정하세요.
+3. Gemini CLI 확장 설정 프롬프트(또는 셸 환경 변수 `BAIZE_API_KEY`)에 키를 입력하면 MCP 도구와 훅에서 바로 사용할 수 있습니다.
 
 별도 명령어 없이 "Baize Memory 상태를 확인해 줘", "내 프로젝트와 취향을 불러와 줘", "이 내용을 기억해 줘"처럼 자연스럽게 대화하면 됩니다.
 

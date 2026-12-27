@@ -1,7 +1,7 @@
 {
   "name": "baize-memory",
   "displayName": "Baize Memory",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "icon": "icon.png",
   "description": "Your memory, becoming a second you. Cross-AI long-term memory for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
   "locales": {
@@ -69,5 +69,13 @@
       "url": "https://baizememory.com/#/settings"
     }
   ],
-  "hooks": "hooks/hooks.json"
+  "hooks": "hooks/hooks.json",
+  "settings": [
+    {
+      "name": "Baize API Key",
+      "description": "Your Baize Memory API key from https://baizememory.com/#/mcp",
+      "envVar": "BAIZE_API_KEY",
+      "sensitive": true
+    }
+  ]
 }

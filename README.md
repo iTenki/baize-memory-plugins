@@ -43,24 +43,34 @@ Then:
 
 1. Sign in at [Memory Connect](https://baizememory.com/#/mcp) to create a dedicated API key (`1 key = 1 slot`).
 2. Set `export BAIZE_API_KEY=baize_memory_...` in your shell environment.
-3. Ask Gemini to check your Baize Memory status (`settling_status`) to confirm the connection.
+3. Ask Gemini to call `memory_index` or `baize_manage({ action: "status" })` to confirm the connection and inspect your active Memory Space.
 
 **Official Gemini Connector (Connected Apps Platform)**: Google's official connector channel does not require a GitHub extension. Apply for Connected Console preview access, configure `https://baizememory.com/mcp` with OAuth 2.1, upload `icon.png` (512×512 PNG), complete domain verification (`/.well-known/google-connected-apps`), test in Developer Mode, and submit for Google review.
 
 ## Available Tools
 
+Baize Memory exposes a consolidated **9-tool · 2-resource · 2-prompt** MCP surface across personal and team **Memory Spaces (记忆空间)**:
+
 | Tool | Purpose | Monthly limit |
 | :--- | :--- | :--- |
-| `memory_recall` | Recall long-term profile, preferences, and recent facts | Unlimited (anti-abuse rate limits only) |
-| `daily_memory_get` | Retrieve daily memory and open-loop items | Unlimited (anti-abuse rate limits only) |
-| `knowledge_search` | Search personal knowledge base entities and relations | Unlimited (anti-abuse rate limits only) |
-| `profile_get` | Read structured long-term memory profile | Unlimited (anti-abuse rate limits only) |
-| `memory_write` | Record new enduring facts, preferences, decisions, or corrections | **Unlimited** |
-| `memory_forget` | Remove outdated or incorrect entries | Unlimited |
-| `memory_conflict_resolve` | Resolve pending memory conflicts | Unlimited |
-| `memory_strengthen_answer` | Answer memory strengthening questions | Unlimited |
-| `settling_status` | View plan, next settling time, and memory/MCP counts | Unlimited |
-| `baize_guide` | Get onboarding and usage guidance | Unlimited |
+| `memory_index` | Lightweight master directory (~1–1.5K chars): counts, top `#id` handles, pending conflicts/strengthening. **Call first** | Unlimited (anti-abuse rate limits only) |
+| `memory_search` | Unified recall across `auto`, `profile`, `knowledge` (Plus+), `daily`, and `as_of` bi-temporal snapshots | Unlimited (anti-abuse rate limits only) |
+| `memory_get` | Fetch full text & provenance trace for specific `#id` handles (`kind: "portrait" | "instant"`) | Unlimited (anti-abuse rate limits only) |
+| `memory_write` | Save durable facts, preferences, or team decisions (returns `saved` / `deduplicated` / `quarantined` / `rejected_noise` / `rejected_secret`) | **Unlimited** |
+| `memory_forget` | Preview or forget outdated/incorrect entries by ID or keyword (creates tombstone) | Unlimited |
+| `skill` | List active Skills, read full Skill body, or view Skill history (`list` / `get` / `history`) | Unlimited |
+| `asset` | Query held assets index, detail, or change history (`index` / `get` / `changes`) | Unlimited |
+| `space` | List personal & team **Memory Spaces (记忆空间)**, enter a space for this session, or exit back to default (`list` / `enter` / `exit`) | Unlimited |
+| `baize_manage` | Check settling schedule/status, resolve conflicts, answer strengthening questions, or read guide (`status` / `resolve_conflict` / `answer_strengthen` / `guide`) | Unlimited |
+
+- **Resources**: `baize://index`, `baize://profile/core`
+- **Prompts**: `baize_catchup`, `baize_review`
+
+## Memory Spaces (Personal & Team)
+
+- Use `space({ action: "list" })` to view accessible personal and team Memory Spaces, `space({ action: "enter", space: "<slug>" })` to switch session context, or pass `space` on individual calls.
+- Optional hook override: set `BAIZE_SPACE=<slug>` (or `selectedSpace` in `~/.dsh/baize-memory-config.json`) so `SessionStart` / `BeforeAgent` / `AfterAgent` hooks target the same Memory Space.
+- **Team Memory Spaces** enforce read-only/frozen/locked rules and a team privacy firewall (personal private info, credentials, and raw customer PII are blocked or quarantined); team Skills default to `candidate` review and conflicts retain both versions.
 
 ## Everyday Examples
 

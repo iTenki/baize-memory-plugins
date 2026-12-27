@@ -44,7 +44,7 @@
 
 1. 在 Gemini CLI / Gemini Connected Apps 開啟 **Plugins（外掛）→ 新增外掛**，選擇 **npm 官方來源**（`registry.npmjs.org`），輸入 **`gemini-baize-memory`** 安裝（或執行 `gemini extensions install --path=.`）。
 2. 登入 [baizememory.com](https://baizememory.com)，在 **記憶接入** 頁面建立 `BAIZE_API_KEY`。
-3. 開啟 **Plugins → gemini-baize-memory**，貼上金鑰並點擊 **儲存並測試**；同時在 DSH 憑證管理或環境變數中設定 `BAIZE_API_KEY`，供 MCP 工具直接呼叫。
+3. 安裝擴充功能時在 Gemini CLI 擴充設定中填入 `BAIZE_API_KEY`（或在終端機環境變數設定 `export BAIZE_API_KEY=...`），供 MCP 工具與 Hook 自動驗證使用。
 
 ## 日常怎麼用
 

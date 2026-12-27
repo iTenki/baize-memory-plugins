@@ -44,7 +44,7 @@ I hope Baize Memory brings a consistent experience across all your AI workflows.
 
 1. In Gemini CLI / Gemini Connected Apps, open **Plugins → Add plugin**, select **npm official registry** (`registry.npmjs.org`), and install **`gemini-baize-memory`** (or run `gemini extensions install --path=.`).
 2. Sign in at [baizememory.com](https://baizememory.com) and create a `BAIZE_API_KEY` on the **Memory Connect** page.
-3. Open **Plugins → gemini-baize-memory**, paste your key, and click **Save & Test**. Also provide `BAIZE_API_KEY` via DSH credentials or environment variables for MCP tools.
+3. Enter `BAIZE_API_KEY` when prompted by Gemini CLI extension settings (or export `BAIZE_API_KEY` in your shell environment) for MCP tools and hooks.
 
 ## How to Use in Daily Chat
 
