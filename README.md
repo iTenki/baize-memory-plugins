@@ -85,7 +85,7 @@ No commands to memorize — just talk naturally:
 
 - **Recall policy**: MCP Recalls are **unlimited on all plans** (no monthly cap); writing new memories (`memory_write`) is likewise never blocked by a monthly quota.
 - **Anti-abuse rate limits**: Default limits are **60 req/min per key** and **180 req/min per account**. Repeated `429` responses trigger a temporary cooldown; 10 failed auth attempts in 15 minutes lock the IP.
-- **Best practices**: Call `memory_recall` once per new conversation; batch related enduring facts into one `memory_write`; stop retrying immediately on HTTP `429` or `401`.
+- **Best practices**: Call `memory_search` (`scope='auto'`) once per new conversation; batch related enduring facts into one `memory_write`; stop retrying immediately on HTTP `429` or `401`.
 
 ## Official Links
 

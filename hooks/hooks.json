@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=start",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=start",
             "timeout": 10000
           }
         ]
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=prompt",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=prompt",
             "timeout": 10000
           }
         ]
@@ -27,7 +27,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'if command -v node >/dev/null 2>&1; then exec node \"$@\"; else exec bun \"$@\"; fi' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=capture",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${extensionPath}/hooks/baize-hook.mjs\" --host=gemini --event=capture",
             "timeout": 10000
           }
         ]
