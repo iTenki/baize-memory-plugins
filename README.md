@@ -3,7 +3,7 @@
 **Your memory, becoming a second you.**  
 **所思皆沉淀，所言皆默契。**
 
-Cross-AI long-term memory powered by **Baize Memory MCP** (`https://baizememory.com/mcp`). Connect once to retain your profile, preferences, daily memory, knowledge base, and active Skills across AI tools.
+Your memory across every agent powered by **Baize Memory MCP** (`https://baizememory.com/mcp`). Connect once to retain your profile, preferences, daily memory, knowledge base, and active Skills across AI tools.
 
 **Languages / 多语言文档**：[简体中文](./docs/DETAIL.zh.md) · [繁體中文](./docs/DETAIL.zh-TW.md) · [English](./docs/DETAIL.en.md) · [日本語](./docs/DETAIL.ja.md) · [한국어](./docs/DETAIL.ko.md)
 
