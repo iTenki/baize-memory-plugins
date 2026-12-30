@@ -1,8 +1,8 @@
 # Baize Memory (白泽记忆) — Windsurf / Devin Desktop Hook Plugin
 
-Connects Windsurf / Devin Desktop (Devin Local agent) to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into lifecycle hooks, with a built-in anti-dirty-data gate and **Memory Space (记忆空间)** support.
+Connects Windsurf / Devin Desktop (Devin Local agent) to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into lifecycle hooks, with a built-in filter for secrets and other sensitive information and **Memory Space (记忆空间)** support.
 
-把 Windsurf / Devin Desktop 接入白泽记忆，通过生命周期 Hook 自动召回、自动沉淀长期记忆，内置防脏数据过滤，支持个人与团队记忆空间。
+把 Windsurf / Devin Desktop 接入白泽记忆，通过生命周期 Hook 自动召回、自动沉淀长期记忆，内置敏感信息过滤，支持个人与团队记忆空间。
 
 Devin Desktop shares its hook format with Devin CLI: hooks live in `.devin/hooks.v1.json`, where the hooks object is the whole file (no `"hooks"` wrapper). User-level hooks go under the `"hooks"` key of `~/.config/devin/config.json`.
 

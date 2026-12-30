@@ -1,8 +1,8 @@
 # Baize Memory (白泽记忆) — Cursor Hook Plugin
 
-Connects Cursor to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into Cursor lifecycle hooks, with a built-in anti-dirty-data gate and **Memory Space (记忆空间)** support.
+Connects Cursor to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into Cursor lifecycle hooks, with a built-in filter for secrets and other sensitive information and **Memory Space (记忆空间)** support.
 
-把 Cursor 接入白泽记忆，并通过 Cursor 生命周期 Hook 自动召回、自动沉淀长期记忆，内置防脏数据过滤，支持个人与团队记忆空间。
+把 Cursor 接入白泽记忆，并通过 Cursor 生命周期 Hook 自动召回、自动沉淀长期记忆，内置敏感信息过滤，支持个人与团队记忆空间。
 
 ## What the hooks do
 

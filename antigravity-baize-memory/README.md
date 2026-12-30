@@ -1,8 +1,8 @@
 # Baize Memory (白泽记忆) — Antigravity Hook Plugin
 
-Connects Google Antigravity to **Baize Memory MCP** (`https://baizememory.com/mcp`) with **Agent Plugins 1.1 portable hooks**, so recall and durable-fact capture run automatically at lifecycle events, with a built-in anti-dirty-data gate and **Memory Space (记忆空间)** support.
+Connects Google Antigravity to **Baize Memory MCP** (`https://baizememory.com/mcp`) with **Agent Plugins 1.1 portable hooks**, so recall and durable-fact capture run automatically at lifecycle events, with built-in filtering for secrets and other sensitive information and **Memory Space (记忆空间)** support.
 
-把 Google Antigravity 接入白泽记忆，通过 Agent Plugins 1.1 便携 Hook 在生命周期事件上自动召回、自动沉淀长期记忆，内置防脏数据过滤，支持个人与团队记忆空间。
+把 Google Antigravity 接入白泽记忆，通过 Agent Plugins 1.1 便携 Hook 在生命周期事件上自动召回、自动沉淀长期记忆，内置密钥等敏感信息过滤，支持个人与团队记忆空间。
 
 This is a portable Agent Plugins 1.1.0 package: `plugin.json`, `hooks.json`, and `mcp.json` declare the 1.1.0 schemas. Portable hooks (including `UserPromptSubmit`) are supported in the Antigravity App.
 

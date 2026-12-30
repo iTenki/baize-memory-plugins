@@ -1,6 +1,6 @@
 # Baize Memory (白泽记忆) — Claude Code & Cursor Plugin
 
-This package connects Claude Code and Cursor to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into host lifecycle hooks with a built-in anti-dirty-data gate and **Memory Space (记忆空间)** support.
+This package connects Claude Code and Cursor to **Baize Memory MCP** (`https://baizememory.com/mcp`) and moves recall and durable-fact capture into host lifecycle hooks with a built-in filter for secrets and other sensitive information and **Memory Space (记忆空间)** support.
 
 ## API Key & Memory Space Resolution
 1. `BAIZE_API_KEY` environment variable (persisted non-plaintext on first use, then removable).

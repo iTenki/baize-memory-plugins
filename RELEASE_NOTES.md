@@ -1,10 +1,10 @@
 ## What's new in {{VERSION}}
 
-Compared with {{PREVIOUS}}, this release fixes Instant Memory display and cleans up recalled context across all eight plugin packages below.
+Compared with {{PREVIOUS}}, this release improves Instant Memory display and makes memory presentation clearer across all eight plugin packages below.
 
-- **Complete Instant Memory** — Plugins now request Instant Memory on its own (`scope=instant`), so recent memories waiting to be settled are no longer crowded out by Memory Portrait or Knowledge Base entries, and the list matches what you see on the Baize Memory website.
-- **Cleaner recalled context** — Internal reference markers are removed before memory is shown or injected into a conversation, so you only see the memory itself.
-- **Updated Skill guidance** — The bundled guidance now documents the Instant Memory scope, helping your AI choose the right memory view.
+- **Complete Instant Memory** — Recent memories now show in full in your AI tool, consistent with what you see on the Baize Memory website.
+- **Clearer memory presentation** — Memories are presented more clearly, so they are easier to read at a glance.
+- **Updated Skill guidance** — The bundled guidance now covers Instant Memory, helping your AI choose the right memory view.
 
 ### Download
 
@@ -14,11 +14,11 @@ Download the zip for your platform: Antigravity, ChatGPT / Codex, Claude Code, C
 
 ## {{VERSION}} 更新说明
 
-与 {{PREVIOUS}} 相比，本次更新修复了全部八个插件包的瞬时记忆显示，并清理了召回内容。
+与 {{PREVIOUS}} 相比，本次更新完善了全部八个插件包的瞬时记忆显示，记忆展示更清晰。
 
-- **瞬时记忆完整显示** — 插件现在单独读取瞬时记忆（`scope=instant`），待沉淀的近期记忆不再被记忆画像或知识库条目挤掉，列表与 Baize Memory 网站保持一致。
-- **召回内容更干净** — 记忆在显示或注入对话前会移除内部引用标记，您看到的只有记忆本身。
-- **Skill 指南更新** — 随包指南已补充瞬时记忆的读取方式，帮助您的 AI 选对记忆视图。
+- **瞬时记忆完整显示** — 近期记忆现在可以在您的 AI 工具中完整查看，与 Baize Memory 网站保持一致。
+- **记忆展示更清晰** — 记忆呈现更清晰，一眼即可看清内容。
+- **Skill 指南更新** — 随包指南已补充瞬时记忆的查看方式，帮助您的 AI 选对记忆视图。
 
 ### 下载
 

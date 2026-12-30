@@ -31,7 +31,7 @@ Every release ships the same `<platform>-baize-memory.zip` archives served by [b
 - **Conflict Adjudication & Strengthening**: Contradictions are shown side-by-side for you to decide — never silently overwritten. Key volatile facts surface for quick verification.
 - **Knowledge Graph, Skills & Held Assets**: Distill people, projects, and rules into structured knowledge, reusable Skills, and an asset index for devices, domains, and subscriptions.
 - **Bi-temporal Recall (`as_of`)**: Query historical snapshots of what was valid at a past timestamp via `memory_search`.
-- **Active Hooks & Safe Boundaries**: Supported CLI/desktop hosts sync context automatically with client-side noise and secret filtering.
+- **Automatic memory**: Supported CLI/desktop hosts bring in relevant memories when a session starts and save important details when it ends, with secrets and other sensitive information filtered out.
 
 ## Consolidated MCP Surface (9 tools · 2 resources · 2 prompts)
 
