@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "baize-memory": {
+      "type": "streamableHttp",
+      "url": "https://baizememory.com/mcp",
+      "timeout": 30000,
+      "headers": {
+        "Authorization": "Bearer ${BAIZE_API_KEY}"
+      }
+    }
+  }
+}

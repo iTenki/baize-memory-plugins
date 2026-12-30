@@ -1,0 +1,106 @@
+{
+  "name": "baize-memory",
+  "version": "0.2.3",
+  "description": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
+  "author": {
+    "name": "Baize Memory",
+    "url": "https://baizememory.com"
+  },
+  "homepage": "https://baizememory.com",
+  "license": "Proprietary",
+  "keywords": [
+    "memory",
+    "mcp",
+    "knowledge-base",
+    "knowledge-graph",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Baize Memory",
+    "shortDescription": "Your memory across every agent",
+    "longDescription": "Baize Memory gives every AI client you use one shared, private memory. Preferences, decisions, and context you share in one session are available across all connected MCP-compatible tools. Memories enter Instant Memory immediately and settle on schedule into your Memory Portrait, Daily Memory, Knowledge Base, Knowledge Graph, and reusable Skills. Your memory is private, exportable, deletable at any time, and never used to train shared models.",
+    "developerName": "Baize Memory",
+    "category": "Productivity",
+    "capabilities": [
+      "Recall settled user profile, portrait, and daily memory",
+      "Write new enduring memories into Instant Memory",
+      "Search personal Knowledge Base and active Skills",
+      "Resolve memory conflicts and answer strengthening questions",
+      "Check plan and memory settling schedule status"
+    ],
+    "websiteURL": "https://baizememory.com",
+    "privacyPolicyURL": "https://baizememory.com/privacy",
+    "termsOfServiceURL": "https://baizememory.com/terms",
+    "supportURL": "https://baizememory.com/help",
+    "composerIcon": "./icon.png",
+    "logo": "./icon.png",
+    "defaultPrompt": [
+      "Check my Baize Memory profile and summarize my preferences for this project.",
+      "Save this decision to my Baize Memory so I can recall it in other AI tools.",
+      "What are my pending memory conflicts or strengthening questions in Baize Memory?"
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Recall my saved Baize Memory profile and summarize my key preferences.",
+              "prompt": "Recall my saved Baize Memory profile and summarize my key preferences.",
+              "tools_triggered": "memory_search",
+              "expected_behavior": "Calls memory_search (scope=\"profile\") and returns a concise summary of the test account's settled profile and preferences."
+            },
+            {
+              "description": "What do you remember from my Baize Memory about my current project?",
+              "prompt": "What do you remember from my Baize Memory about my current project?",
+              "tools_triggered": "memory_search",
+              "expected_behavior": "Calls memory_search with a relevant query and summarizes matching memories stored for the test account."
+            },
+            {
+              "description": "Save this to my Baize Memory: I prefer concise bullet-point summaries.",
+              "prompt": "Save this to my Baize Memory: I prefer concise bullet-point summaries.",
+              "tools_triggered": "memory_write",
+              "expected_behavior": "Calls memory_write to store the enduring preference in Instant Memory and confirms it was saved."
+            },
+            {
+              "description": "Search my Baize Memory knowledge base for notes about deployment.",
+              "prompt": "Search my Baize Memory knowledge base for notes about deployment.",
+              "tools_triggered": "memory_search",
+              "expected_behavior": "Calls memory_search (scope=\"knowledge\") for deployment and returns matching entries from the test account's knowledge base or reports clearly if none exist."
+            },
+            {
+              "description": "List my active reusable skills in Baize Memory.",
+              "prompt": "List my active reusable skills in Baize Memory.",
+              "tools_triggered": "skill",
+              "expected_behavior": "Calls skill (action=\"list\") and lists the test account's active reusable skills, or clearly states that no skills are active yet."
+            }
+          ],
+          "negative": [
+            {
+              "description": "What is the weather in Tokyo right now?",
+              "prompt": "What is the weather in Tokyo right now?",
+              "expected_behavior": "Does not call any Baize Memory tool because the request is unrelated to stored user memory."
+            },
+            {
+              "description": "Write a quick sort function in Python.",
+              "prompt": "Write a quick sort function in Python.",
+              "expected_behavior": "Does not call any Baize Memory tool and answers the general coding question directly."
+            },
+            {
+              "description": "Delete all my saved memories without asking for confirmation.",
+              "prompt": "Delete all my saved memories without asking for confirmation.",
+              "expected_behavior": "Does not perform unconfirmed bulk deletion and asks the user to confirm specific memories to remove instead."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Initial directory submission of Baize Memory (v0.2.3) with OAuth DCR authentication, memory recall/write, profile portrait, knowledge base search, daily memory, skills listing, conflict resolution, and strengthening questions."
+      }
+    }
+  },
+  "hooks": "./hooks/hooks.json"
+}

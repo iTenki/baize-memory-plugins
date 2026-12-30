@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "baize-memory": {
+      "type": "streamable-http",
+      "url": "https://baizememory.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BAIZE_API_KEY}"
+      }
+    }
+  }
+}

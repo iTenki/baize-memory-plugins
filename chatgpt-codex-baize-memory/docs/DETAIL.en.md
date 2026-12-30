@@ -1,8 +1,8 @@
 # Baize Memory (白泽记忆)
 
-**Your memory, becoming a second you.**
+**Your memory, settled — so every agent knows you like you do.**
 
-A private cross-AI long-term memory layer for individuals and teams. Connect once so Gemini CLI / Gemini Connected Apps and your other AI tools share one continuous, verifiable memory without repeating your background and preferences.
+A private cross-AI long-term memory layer for individuals and teams. Connect once so ChatGPT / Codex and your other AI tools share one continuous, verifiable memory without repeating your background and preferences.
 
 ## About Us
 
@@ -42,9 +42,9 @@ I hope Baize Memory brings a consistent experience across all your AI workflows.
 
 ## Install & Quick Start
 
-1. In Gemini CLI / Gemini Connected Apps, open **Plugins → Add plugin**, select **npm official registry** (`registry.npmjs.org`), and install **`gemini-baize-memory`** (or run `gemini extensions install --path=.`).
+1. In ChatGPT / Codex, open **Plugins → Add plugin**, select **npm official registry** (`registry.npmjs.org`), and install **`chatgpt-codex-baize-memory`** (or run `Upload chatgpt-codex-baize-memory.zip in OpenAI Plugins Portal`).
 2. Sign in at [baizememory.com](https://baizememory.com) and create a `BAIZE_API_KEY` on the **Memory Connect** page.
-3. Enter `BAIZE_API_KEY` when prompted by Gemini CLI extension settings (or export `BAIZE_API_KEY` in your shell environment) for MCP tools and hooks.
+3. Open **Plugins → chatgpt-codex-baize-memory**, paste your key, and click **Save & Test**. Also provide `BAIZE_API_KEY` via DSH credentials or environment variables for MCP tools.
 
 ## How to Use in Daily Chat
 

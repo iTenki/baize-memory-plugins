@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "baize-memory": {
+      "type": "http",
+      "url": "https://baizememory.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://baizememory.com/oauth/authorize",
+            "tokenUrl": "https://baizememory.com/oauth/token",
+            "registrationUrl": "https://baizememory.com/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

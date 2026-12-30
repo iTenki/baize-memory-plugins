@@ -1,0 +1,105 @@
+{
+  "id": "baize-memory",
+  "name": "白泽记忆 Baize Memory",
+  "nameEn": "Baize Memory",
+  "version": "0.2.3",
+  "category": "productivity",
+  "description": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。",
+  "descriptionEn": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
+  "locales": {
+    "zh-CN": {
+      "name": "白泽记忆 Baize Memory",
+      "description": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。"
+    },
+    "zh-TW": {
+      "name": "白澤記憶 Baize Memory",
+      "description": "所思皆沉澱，所言皆默契。面向個人與團隊的跨 AI 長期記憶層，一次連線支援無限次記憶沉澱，生成記憶畫像、瞬時記憶與記憶圖譜（知識庫、知識圖譜與 Skills）。"
+    },
+    "en": {
+      "name": "Baize Memory",
+      "description": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills)."
+    },
+    "ja": {
+      "name": "Baize Memory（白沢記憶）",
+      "description": "あなたの記憶が、もうひとりのあなたになる。個人とチームのためのクロス AI 長期記憶レイヤー。一度の接続で無制限の記憶定着に対応し、記憶ポートレート・瞬時記憶・記憶グラフ（ナレッジベース・知識グラフ・Skills）を生成します。"
+    },
+    "ko": {
+      "name": "Baize Memory (백택 기억)",
+      "description": "당신의 기억이, 또 다른 당신이 됩니다. 개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번의 연결로 무제한 기억 정착을 지원하며 기억 프로필, 순시 기억, 기억 그래프(지식 베이스, 지식 그래프, Skills)를 생성합니다."
+    }
+  },
+  "homepage": "https://baizememory.com",
+  "supportUrl": "https://baizememory.com/#/help",
+  "icon": "icon.png",
+  "integrationType": "mcp",
+  "auth": {
+    "type": "api_key",
+    "env": "BAIZE_API_KEY",
+    "label": "白泽记忆 API 密钥（baize_memory_...）",
+    "helpUrl": "https://baizememory.com/#/mcp",
+    "inputType": "password"
+  },
+  "links": [
+    {
+      "label": "白泽记忆简介与痛点",
+      "labelEn": "Overview & Pain Points",
+      "url": "https://baizememory.com/#/"
+    },
+    {
+      "label": "获取 / 管理密钥",
+      "labelEn": "API Keys & Connect",
+      "url": "https://baizememory.com/#/mcp"
+    },
+    {
+      "label": "瞬时记忆",
+      "labelEn": "Instant Memory",
+      "url": "https://baizememory.com/#/instant"
+    },
+    {
+      "label": "记忆加强",
+      "labelEn": "Memory Strengthening",
+      "url": "https://baizememory.com/#/strengthen"
+    },
+    {
+      "label": "记忆冲突",
+      "labelEn": "Memory Conflicts",
+      "url": "https://baizememory.com/#/conflicts"
+    },
+    {
+      "label": "记忆图谱 · 知识库 & Skills",
+      "labelEn": "Knowledge Base & Skills",
+      "url": "https://baizememory.com/#/knowledge"
+    },
+    {
+      "label": "订阅情况与方案",
+      "labelEn": "Plans & Quota",
+      "url": "https://baizememory.com/#/plans"
+    },
+    {
+      "label": "下次沉淀时间与排期",
+      "labelEn": "Settling Schedule",
+      "url": "https://baizememory.com/#/settings"
+    }
+  ],
+  "source": "baize-memory",
+  "name_zh": "白泽记忆 Baize Memory",
+  "name_en": "Baize Memory",
+  "description_zh": "所思皆沉淀，所言皆默契。面向个人与团队的跨 AI 长期记忆层，一次连接支持无限次记忆沉淀，生成记忆画像、瞬时记忆、个人知识库与 Skills。",
+  "description_en": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
+  "examples_zh": [
+    "查看我的白泽记忆状态和下次沉淀时间",
+    "先回忆一下我最近在做的项目和偏好，然后继续帮我处理",
+    "帮我记住：我偏好简洁直接的回答，交付前先列关键改动",
+    "读取我昨天的每日记忆和未完成事项",
+    "看看有没有待复核的记忆加强问题或记忆冲突"
+  ],
+  "examples_en": [
+    "Check my Baize Memory status and next settling time.",
+    "Recall what I've been working on recently and my preferences.",
+    "Remember that I prefer concise, direct answers with clear summaries.",
+    "Retrieve yesterday's daily memory and open loops.",
+    "Show any pending memory strengthening questions or conflicts."
+  ],
+  "auth_mode": "token",
+  "hooks": "./hooks/hooks.json"
+}

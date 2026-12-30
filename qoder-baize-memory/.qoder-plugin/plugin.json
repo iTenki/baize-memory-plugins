@@ -1,7 +1,7 @@
 {
-  "name": "baize-memory",
-  "displayName": "Baize Memory",
-  "version": "0.2.4",
+  "id": "baize-memory",
+  "name": "Baize Memory",
+  "version": "0.1.2",
   "icon": "icon.png",
   "description": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
   "locales": {
@@ -27,55 +27,60 @@
     }
   },
   "homepage": "https://baizememory.com",
-  "mcpServers": {
-    "baize-memory": {
-      "httpUrl": "https://baizememory.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${BAIZE_API_KEY}"
-      }
+  "repository": "https://baizememory.com",
+  "mcpConfig": ".mcp.json",
+  "skills": [
+    "skills/baize-memory"
+  ],
+  "config": {
+    "BAIZE_API_KEY": {
+      "type": "secret",
+      "required": true,
+      "label": "Baize API Key (baize_memory_...)",
+      "helpUrl": "https://baizememory.com/#/mcp"
     }
   },
   "links": [
     {
-      "label": "Overview & Pain Points",
+      "label": "白泽记忆简介与痛点",
+      "labelEn": "Overview & Pain Points",
       "url": "https://baizememory.com/#/"
     },
     {
-      "label": "API Keys & Connect",
+      "label": "获取 / 管理密钥",
+      "labelEn": "API Keys & Connect",
       "url": "https://baizememory.com/#/mcp"
     },
     {
-      "label": "Instant Memory",
+      "label": "瞬时记忆",
+      "labelEn": "Instant Memory",
       "url": "https://baizememory.com/#/instant"
     },
     {
-      "label": "Memory Strengthening",
+      "label": "记忆加强",
+      "labelEn": "Memory Strengthening",
       "url": "https://baizememory.com/#/strengthen"
     },
     {
-      "label": "Memory Conflicts",
+      "label": "记忆冲突",
+      "labelEn": "Memory Conflicts",
       "url": "https://baizememory.com/#/conflicts"
     },
     {
-      "label": "Knowledge Base & Skills",
+      "label": "记忆图谱 · 知识库 & Skills",
+      "labelEn": "Knowledge Base & Skills",
       "url": "https://baizememory.com/#/knowledge"
     },
     {
-      "label": "Plans & Quota",
+      "label": "订阅情况与方案",
+      "labelEn": "Plans & Quota",
       "url": "https://baizememory.com/#/plans"
     },
     {
-      "label": "Settling Schedule",
+      "label": "下次沉淀时间与排期",
+      "labelEn": "Settling Schedule",
       "url": "https://baizememory.com/#/settings"
     }
   ],
-  "hooks": "hooks/hooks.json",
-  "settings": [
-    {
-      "name": "Baize API Key",
-      "description": "Your Baize Memory API key from https://baizememory.com/#/mcp",
-      "envVar": "BAIZE_API_KEY",
-      "sensitive": true
-    }
-  ]
+  "hooks": "hooks/hooks.json"
 }

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"$HOME/.baize/hooks/baize-hook.mjs\" --host=cursor --event=start",
+        "timeout": 10
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{\\\"continue\\\":true}\"' _ \"$HOME/.baize/hooks/baize-hook.mjs\" --host=cursor --event=prompt",
+        "timeout": 10
+      }
+    ],
+    "stop": [
+      {
+        "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"$HOME/.baize/hooks/baize-hook.mjs\" --host=cursor --event=capture",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "baize-memory": {
+      "url": "https://baizememory.com/mcp",
+      "transport": "http",
+      "headers": {
+        "Authorization": "Bearer ${BAIZE_API_KEY}"
+      }
+    }
+  }
+}

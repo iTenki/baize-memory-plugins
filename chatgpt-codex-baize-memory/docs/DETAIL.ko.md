@@ -1,8 +1,8 @@
 # Baize Memory（백택 기억）
 
-**당신의 기억이, 또 다른 당신이 됩니다.**
+**생각은 기억으로, 모든 AI와 완벽한 호흡.**
 
-개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번 연결하면 Gemini CLI / Gemini Connected Apps와 다른 AI 도구들이 하나의 개인 기억을 공유해 매번 배경과 취향을 다시 설명할 필요가 없습니다.
+개인과 팀을 위한 크로스 AI 장기 기억 레이어. 한 번 연결하면 ChatGPT / Codex와 다른 AI 도구들이 하나의 개인 기억을 공유해 매번 배경과 취향을 다시 설명할 필요가 없습니다.
 
 ## 백택 소개（About Us）
 
@@ -42,9 +42,9 @@ Baize Memory는 처음부터 제품으로 기획한 것이 아니라, 제가 여
 
 ## 설치 및 사용법
 
-1. Gemini CLI / Gemini Connected Apps에서 **Plugins → 플러그인 추가**를 열고 **npm 공식 저장소**(`registry.npmjs.org`)에서 **`gemini-baize-memory`**를 설치합니다(또는 `gemini extensions install --path=.`).
+1. ChatGPT / Codex에서 **Plugins → 플러그인 추가**를 열고 **npm 공식 저장소**(`registry.npmjs.org`)에서 **`chatgpt-codex-baize-memory`**를 설치합니다(또는 `Upload chatgpt-codex-baize-memory.zip in OpenAI Plugins Portal`).
 2. [baizememory.com](https://baizememory.com)에 로그인해 연결 페이지에서 `BAIZE_API_KEY`를 생성합니다.
-3. Gemini CLI 확장 설정 프롬프트(또는 셸 환경 변수 `BAIZE_API_KEY`)에 키를 입력하면 MCP 도구와 훅에서 바로 사용할 수 있습니다.
+3. **Plugins → chatgpt-codex-baize-memory**에서 키를 붙여넣고 **저장 및 테스트**를 누릅니다. MCP 도구용으로 DSH 자격 증명 또는 환경 변수 `BAIZE_API_KEY`에도 설정하세요.
 
 별도 명령어 없이 "Baize Memory 상태를 확인해 줘", "내 프로젝트와 취향을 불러와 줘", "이 내용을 기억해 줘"처럼 자연스럽게 대화하면 됩니다.
 

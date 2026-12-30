@@ -1,0 +1,13 @@
+{
+  "name": "baize-memory",
+  "version": "0.2.3",
+  "description": "Your memory, becoming a second you. Your memory across every agent with SessionStart/UserPromptSubmit/Stop hooks + anti-dirty-data gate.",
+  "author": {
+    "name": "Baize Memory",
+    "url": "https://baizememory.com"
+  },
+  "homepage": "https://baizememory.com",
+  "hooks": "./hooks/hooks.json",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

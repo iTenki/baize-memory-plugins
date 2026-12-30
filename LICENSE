@@ -14,10 +14,12 @@ software. No rights are granted except as expressly stated below.
 Permitted use / 允许的使用
 
 You may install and use the unmodified plugin solely to connect your AI
-tools to the Baize Memory service under your own Baize Memory account.
+tools to the Baize Memory service under your own Baize Memory account,
+including in your everyday work and internal business or commercial
+workflows.
 
-您仅可安装并使用未经修改的本插件，以您本人的白泽记忆账号将您的 AI
-工具接入白泽记忆服务。
+您可安装并使用未经修改的本插件，仅用于以您本人的白泽记忆账号将您的
+AI 工具接入白泽记忆服务，包括用于您的日常工作及内部办公或商业场景。
 
 Prohibited / 禁止事项
 
@@ -33,11 +35,11 @@ Without prior written permission from Baize Memory, you must not:
    产品，或以暗示官方身份、背书或关联的方式使用白泽记忆的名称、标识
    或品牌形象。
 
-2. Use this plugin for any commercial purpose, including selling,
-   renting, sublicensing, or offering it (or a service built on it) for
-   a fee.
-   将本插件用于任何商业目的，包括出售、出租、再许可，或以收费方式
-   提供本插件或基于本插件的服务。
+2. Resell, rent, lease, sublicense, or offer this plugin itself (or a
+   hosted/white-label service built on this plugin) to third parties
+   for a fee or otherwise commercially distribute it.
+   向第三方出售、出租、出借、再许可本插件本身，或基于本插件向第三方
+   提供收费的托管/贴牌服务，或以其他方式进行商业分发。
 
 3. Copy, redistribute, publish, mirror, or sublicense this plugin or any
    modified version of it, in whole or in part, whether or not for a fee.

@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${CODEBUDDY_PLUGIN_ROOT}/hooks/baize-hook.mjs\" --host=workbuddy --event=start",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${CODEBUDDY_PLUGIN_ROOT}/hooks/baize-hook.mjs\" --host=workbuddy --event=prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'for c in node bun \"$HOME/.bun/bin/bun\" /opt/homebrew/bin/node /opt/homebrew/bin/bun /usr/local/bin/node /usr/local/bin/bun \"$HOME/.volta/bin/node\" \"$HOME/.asdf/shims/node\"; do command -v \"$c\" >/dev/null 2>&1 && exec \"$c\" \"$@\"; done; echo \"{}\"' _ \"${CODEBUDDY_PLUGIN_ROOT}/hooks/baize-hook.mjs\" --host=workbuddy --event=capture",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

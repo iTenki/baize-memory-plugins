@@ -2,7 +2,7 @@
 
 **所思皆沉淀，所言皆默契。**
 
-面向个人与团队的跨 AI 长期记忆层。一次接入后，Gemini CLI / Gemini Connected Apps 与你常用的其他 AI 工具共享同一套私有记忆体系，告别跨平台重复交代背景与偏好。
+面向个人与团队的跨 AI 长期记忆层。一次接入后，WorkBuddy 与你常用的其他 AI 工具共享同一套私有记忆体系，告别跨平台重复交代背景与偏好。
 
 ## About Us
 
@@ -42,9 +42,9 @@
 
 ## 安装与快速接入
 
-1. 在 Gemini CLI / Gemini Connected Apps 打开 **Plugins（插件）→ 添加插件**，选择 **npm 官方源**（`registry.npmjs.org`），输入 **`gemini-baize-memory`** 安装（或执行 `gemini extensions install --path=.`）。
+1. 在 WorkBuddy 打开 **Plugins（插件）→ 添加插件**，搜索 **`Baize Memory`** 安装（或按自定义连接器添加 `Install Baize Memory from WorkBuddy Connector Marketplace or Custom Connector (https://baizememory.com/mcp)`）。
 2. 登录 [baizememory.com](https://baizememory.com)，在 **记忆接入** 页面创建 `BAIZE_API_KEY`。
-3. 安装扩展时在 Gemini CLI 扩展设置中填入 `BAIZE_API_KEY`（或在终端环境变量中设置 `export BAIZE_API_KEY=...`），供 MCP 工具与 Hook 自动鉴权使用。
+3. 打开 **Plugins → workbuddy-baize-memory**，粘贴密钥并点击 **保存并测试**；或在连接器的 Authorization 请求头中填入 `Bearer <你的密钥>`。
 
 ## 日常怎么用
 

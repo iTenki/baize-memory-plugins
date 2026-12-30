@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "baize-memory",
+  "displayName": "Baize Memory (白泽记忆)",
+  "version": "0.1.0",
+  "description": "Baize Memory (白泽记忆) — cross-AI long-term memory with portable SessionStart, UserPromptSubmit, and Stop hooks (Agent Plugins 1.1) and an anti-dirty-data gate.",
+  "author": {
+    "name": "Baize Memory",
+    "url": "https://baizememory.com"
+  },
+  "homepage": "https://baizememory.com"
+}

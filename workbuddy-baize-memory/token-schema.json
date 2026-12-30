@@ -1,0 +1,16 @@
+{
+  "title": "白泽记忆 API 密钥 / Baize Memory API Key",
+  "description": "登录 https://baizememory.com/#/mcp 生成专属密钥（格式为 baize_memory_...，1 把密钥 = 1 个接入位）。Sign in at https://baizememory.com/#/mcp to generate a dedicated API key (1 key = 1 slot).",
+  "fields": [
+    {
+      "key": "BAIZE_API_KEY",
+      "label": "Baize Memory API Key",
+      "labelZh": "白泽记忆 API 密钥",
+      "type": "password",
+      "required": true,
+      "placeholder": "baize_memory_...",
+      "helpUrl": "https://baizememory.com/#/mcp",
+      "description": "Generate a dedicated API key at https://baizememory.com/#/mcp (1 key = 1 slot)."
+    }
+  ]
+}
