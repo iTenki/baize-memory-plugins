@@ -1,7 +1,7 @@
 {
   "id": "baize-memory",
   "name": "Baize Memory",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "description": "Your memory, becoming a second you. Your memory across every agent for individuals and teams: connect once for unlimited memory settling, generating your Memory Portrait, Instant Memory, and Memory Graph (Knowledge Base, Knowledge Graph, and Skills).",
   "locales": {

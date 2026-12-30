@@ -14,7 +14,7 @@ description: 使用白泽记忆（Baize Memory）跨平台管理个人与团队�
 | 工具名 | 用途 | 关键参数与说明 |
 | :--- | :--- | :--- |
 | `memory_index` | 轻量总目录索引（~1–1.5K 字符），展示各分类计数、Top `#id` 句柄与待处理冲突/加强数 | **检索前优先调用**，可选 `space` |
-| `memory_search` | 统一检索记忆画像、瞬时记忆、知识库、每日记忆与历史快照 | `scope`: `auto | profile | knowledge | daily | as_of`；默认 `detail="compact"`，可选 `space` |
+| `memory_search` | 统一检索记忆画像、瞬时记忆、知识库、每日记忆与历史快照 | `scope`: `auto | instant | profile | knowledge | daily | as_of`（instant=仅未沉淀瞬时记忆）；默认 `detail="compact"`，可选 `space` |
 | `memory_get` | 按 `#id` 获取单条或批量（最多 10 条）记忆全文与溯源信息 | `kind`: `portrait | instant`，`id` / `ids`，可选 `space` |
 | `memory_write` | 写入持久事实、偏好、工作规范或团队决策到瞬时记忆 | 返回结构化状态：`saved` / `deduplicated` / `quarantined` / `rejected_noise` / `rejected_secret` |
 | `memory_forget` | 按 ID 或关键词遗忘过期或错误记忆（自动生成墓碑防止重复写入） | 关键词删除先预览，确认时传 `confirm: true` |

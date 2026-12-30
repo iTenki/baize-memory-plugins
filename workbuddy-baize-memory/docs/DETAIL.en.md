@@ -2,7 +2,7 @@
 
 **Your memory, becoming a second you.**
 
-A private cross-AI long-term memory layer for individuals and teams. Connect once so WorkBuddy and your other AI tools share one continuous, verifiable memory without repeating your background and preferences.
+Your memory across every agent — private, continuous, and verifiable for individuals and teams. Connect once so WorkBuddy and your other AI tools share one memory without repeating your background and preferences.
 
 ## About Us
 

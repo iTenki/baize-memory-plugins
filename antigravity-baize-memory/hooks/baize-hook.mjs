@@ -958,6 +958,15 @@ function runSelfTest() {
   if (failed > 0) process.exit(1);
 }
 
+/* 内部标记（[portrait #id · date · space:x] 等）只供服务端溯源，
+   注入上下文前剥离，避免被模型原样复述给用户。 */
+function stripInternalMarkers(text) {
+  return String(text || "")
+    .replace(/^\s*-\s*\[(?:portrait|memory)\s+#\d+[^\]]*\]\s*/gim, "- ")
+    .replace(/\[(?:portrait|memory)\s+#\d+[^\]]*\]\s*/gi, "")
+    .replace(/\[portrait_id=\d+[^\]]*\]\s*/gi, "");
+}
+
 async function main() {
   if (process.argv.includes("--self-test")) {
     runSelfTest();
@@ -992,7 +1001,7 @@ async function main() {
     }
     const query = normalizeText(prompt).slice(0, 200);
     const recalled = await callMcpTool(apiKey, "memory_search", { query, scope: "auto", limit: 6 });
-    const usable = recalled && !/abstain|未命中|暂无相关/i.test(recalled) ? recalled : "";
+    const usable = recalled && !/abstain|未命中|暂无相关/i.test(recalled) ? stripInternalMarkers(recalled) : "";
     emitContext(host, promptEvent, usable);
     return;
   }
@@ -1002,7 +1011,7 @@ async function main() {
   if (mode === "start") {
     if (!apiKey) { emitContext(host, hostEvent, ""); return; }
     const idx = await callMcpTool(apiKey, "memory_index", {});
-    emitContext(host, hostEvent || "SessionStart", idx);
+    emitContext(host, hostEvent || "SessionStart", stripInternalMarkers(idx));
     return;
   }
 

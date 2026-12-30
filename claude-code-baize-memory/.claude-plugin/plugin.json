@@ -1,6 +1,6 @@
 {
   "name": "baize-memory",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Baize Memory (白泽记忆) — Your memory across every agent with host-level SessionStart, UserPromptSubmit, and Stop hooks + anti-dirty-data filter.",
   "author": {
     "name": "Baize Memory",

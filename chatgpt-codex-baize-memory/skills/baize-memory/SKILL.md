@@ -9,7 +9,7 @@ description: Your memory across every agent across personal and team Memory Spac
 
 ### Tools
 1. `memory_index({ space? })` — Lightweight master directory (~1–1.5K chars): counts per category, top `#id` handles, pending conflicts/strengthening counts, and recommended next tool. **Always call this first** before deep searches.
-2. `memory_search({ query?, scope?, detail?, date?, days?, as_of?, mode?, limit?, max_chars?, space? })` — Unified recall across `auto` (hybrid), `profile` (Memory Portrait), `knowledge` (Knowledge Base & multi-hop graph, Plus+), `daily` (Daily Memory & open loops), and `as_of` (bi-temporal historical snapshot).
+2. `memory_search({ query?, scope?, detail?, date?, days?, as_of?, mode?, limit?, max_chars?, space? })` — Unified recall across `auto` (hybrid), `instant` (unsettled instant memories only), `profile` (Memory Portrait), `knowledge` (Knowledge Base & multi-hop graph, Plus+), `daily` (Daily Memory & open loops), and `as_of` (bi-temporal historical snapshot).
 3. `memory_get({ kind: "portrait" | "instant", id?, ids?, space? })` — Fetch full text and provenance trace for specific `#id` handles returned by `memory_index` or `memory_search`.
 4. `memory_write({ text, source?, space? })` — Save durable facts, preferences, working rules, or project decisions into Instant Memory. Returns structured status: `saved`, `deduplicated`, `quarantined` (team privacy firewall), `rejected_noise`, or `rejected_secret`.
 5. `memory_forget({ id?, keyword?, kind?, confirm?, limit?, space? })` — Preview or forget outdated/incorrect memories by ID or keyword (keyword deletion previews first and requires `confirm: true`; creates a tombstone to prevent automatic re-saving).

@@ -1,7 +1,7 @@
 {
   "name": "baize-memory",
   "displayName": "Baize Memory",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "icon": "icon.png",
   "description": "Your memory, becoming a second you. A Multi AI Memory layer for individuals and teams with Memory Spaces, Active Hooks, Memory Portrait, Knowledge Graph, Skills, Assets, and bi-temporal recall.",
   "locales": {
